@@ -1,10 +1,14 @@
 # Procurando por técnicas avançadas de SEO?
 
-Aqui na [www.consultorseo.biz](https://www.consultorseo.biz/)você encontrará o que há de mais avançado em técnicas de SEO!
+Aqui na [www.consultorseo.biz](https://www.consultorseo.biz/), você encontrará o que há de mais avançado em técnicas de SEO!
 
-No post de hoje vamos falar sobre Grey hat SEO!
+No post de hoje vamos falar sobre Black hat e Grey hat SEO!
+
+
 
 ## O que é grey hat SEO?
+
+![o que é black hat seo](https://i.pinimg.com/564x/b7/a9/1e/b7a91eaf567a7566562dbfd40fda38b9.jpg)
 
 Se você está olhando para SEO, você deve ter notado os diferentes termos do chapéu, chapéu branco e chapéu preto e aquele que você mencionou como chapéu cinza.
 
